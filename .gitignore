@@ -1,0 +1,12 @@
+
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+chroma_db/
+node_modules/
+frontend/dist/
+
+# Temporarily exclude Day17Lab from initial main push
+/Day17Lab/
