@@ -1,0 +1,11 @@
+Day17Lab - Endpoint Performance Benchmark
+Endpoint: POST /tickets/similar
+Total Requests: 30
+Successful Requests: 30
+Failed Requests: 0
+Average Latency: 408.19 ms
+Maximum Latency: 501.06 ms
+P95 Latency: 430.86 ms
+Required P95: < 1500 ms
+Result: PASS
+Environment: Local Windows development environment
