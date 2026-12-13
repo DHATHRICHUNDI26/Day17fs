@@ -1,0 +1,83 @@
+
+[
+  {
+    "ticket_id": 1001,
+    "title": "Laptop not starting",
+    "description": "Laptop does not power on when pressing the power button. No lights or fan activity.",
+    "resolution": "Performed a power reset and replaced the faulty power adapter.",
+    "category": "Hardware",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1002,
+    "title": "Laptop running very slowly",
+    "description": "Laptop takes a long time to boot and applications respond slowly.",
+    "resolution": "Removed unnecessary startup applications and upgraded RAM.",
+    "category": "Performance",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1003,
+    "title": "WiFi connection keeps disconnecting",
+    "description": "Laptop frequently loses wireless network connectivity.",
+    "resolution": "Updated wireless network drivers and reset network configuration.",
+    "category": "Network",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1004,
+    "title": "Unable to connect to VPN",
+    "description": "Employee cannot establish a VPN connection while working remotely.",
+    "resolution": "Reinstalled VPN client and corrected authentication settings.",
+    "category": "Network",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1005,
+    "title": "Blue screen error during startup",
+    "description": "Laptop displays a blue screen error during Windows startup.",
+    "resolution": "Updated problematic drivers and repaired corrupted system files.",
+    "category": "Software",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1006,
+    "title": "Keyboard keys not responding",
+    "description": "Several laptop keyboard keys do not register when typing.",
+    "resolution": "Reinstalled keyboard drivers and replaced the damaged keyboard.",
+    "category": "Hardware",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1007,
+    "title": "Printer not detected",
+    "description": "Computer cannot detect the office network printer.",
+    "resolution": "Reinstalled printer drivers and configured the correct printer port.",
+    "category": "Hardware",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1008,
+    "title": "Outlook application crashing",
+    "description": "Microsoft Outlook closes unexpectedly when opening emails.",
+    "resolution": "Disabled the faulty add-in and repaired the Outlook installation.",
+    "category": "Software",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1009,
+    "title": "Laptop overheating",
+    "description": "Laptop becomes excessively hot and shuts down during normal usage.",
+    "resolution": "Cleaned cooling fans and replaced thermal paste.",
+    "category": "Hardware",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": 1010,
+    "title": "Unable to access shared drive",
+    "description": "Employee receives access denied errors when opening a shared network folder.",
+    "resolution": "Corrected folder permissions and reconnected the network drive.",
+    "category": "Network",
+    "status": "Resolved"
+  }
+]
